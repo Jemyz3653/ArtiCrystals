@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.tourmaline.break",
+  "fall_sound": "articrystals:crystal.tourmaline.fall",
+  "hit_sound": "articrystals:crystal.tourmaline.hit",
+  "place_sound": "articrystals:crystal.tourmaline.place",
+  "step_sound": "articrystals:crystal.tourmaline.step"
+}

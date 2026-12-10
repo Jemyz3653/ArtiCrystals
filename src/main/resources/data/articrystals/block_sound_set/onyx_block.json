@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.onyx.break",
+  "fall_sound": "articrystals:crystal.onyx.fall",
+  "hit_sound": "articrystals:crystal.onyx.hit",
+  "place_sound": "articrystals:crystal.onyx.place",
+  "step_sound": "articrystals:crystal.onyx.step"
+}

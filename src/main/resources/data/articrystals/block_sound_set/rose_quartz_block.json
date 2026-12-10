@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.rose_quartz.break",
+  "fall_sound": "articrystals:crystal.rose_quartz.fall",
+  "hit_sound": "articrystals:crystal.rose_quartz.hit",
+  "place_sound": "articrystals:crystal.rose_quartz.place",
+  "step_sound": "articrystals:crystal.rose_quartz.step"
+}

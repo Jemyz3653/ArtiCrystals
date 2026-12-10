@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.sapphire.break",
+  "fall_sound": "articrystals:crystal.sapphire.fall",
+  "hit_sound": "articrystals:crystal.sapphire.hit",
+  "place_sound": "articrystals:crystal.sapphire.place",
+  "step_sound": "articrystals:crystal.sapphire.step"
+}

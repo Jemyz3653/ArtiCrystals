@@ -28,13 +28,13 @@ public final class SynthesisMenu extends AbstractContainerMenu {
     public SynthesisMenu(int id, Inventory inventory, ContainerLevelAccess access) {
         super(ArtiCrystals.SYNTHESIS_MENU, id);
         this.access = access;
-        addSlot(new Slot(output, 0, 132, 55) {
+        addSlot(new Slot(output, 0, 132, 55, Slot.Section.RESULT) {
             @Override public boolean mayPlace(ItemStack stack) { return false; }
             @Override public boolean isFake() { return true; }
             @Override public void onTake(Player player, ItemStack stack) { consume(player, stack); }
         });
         for (int row = 0; row < 3; row++) for (int col = 0; col < 3; col++)
-            addSlot(new Slot(input, col + row * 3, 30 + col * 18, 37 + row * 18));
+            addSlot(new Slot(input, col + row * 3, 30 + col * 18, 37 + row * 18, Slot.Section.INPUT));
         addStandardInventorySlots(inventory, 8, 112);
     }
 

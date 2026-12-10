@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.fluorite.break",
+  "fall_sound": "articrystals:crystal.fluorite.fall",
+  "hit_sound": "articrystals:crystal.fluorite.hit",
+  "place_sound": "articrystals:crystal.fluorite.place",
+  "step_sound": "articrystals:crystal.fluorite.step"
+}

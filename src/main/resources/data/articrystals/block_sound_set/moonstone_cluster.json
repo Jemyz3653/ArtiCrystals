@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.moonstone.cluster_break",
+  "fall_sound": "articrystals:crystal.moonstone.fall",
+  "hit_sound": "articrystals:crystal.moonstone.hit",
+  "place_sound": "articrystals:crystal.moonstone.place",
+  "step_sound": "articrystals:crystal.moonstone.step"
+}

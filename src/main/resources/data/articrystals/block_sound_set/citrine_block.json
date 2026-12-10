@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.citrine.break",
+  "fall_sound": "articrystals:crystal.citrine.fall",
+  "hit_sound": "articrystals:crystal.citrine.hit",
+  "place_sound": "articrystals:crystal.citrine.place",
+  "step_sound": "articrystals:crystal.citrine.step"
+}

@@ -15,7 +15,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SpyglassItem;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import java.util.EnumMap;
 import java.util.Map;
@@ -50,7 +50,7 @@ public final class ArtiCrystals implements ModInitializer {
     @Override public void onInitialize() {
         CrystalSounds.register();
         SYNTHESIS_MENU = Registry.register(BuiltInRegistries.MENU, id("synthesis"), new MenuType<>(SynthesisMenu::new, FeatureFlags.VANILLA_SET));
-        SYNTHESIZER = block("crystal_synthesizer", SynthesisTableBlock::new, BlockBehaviour.Properties.of().strength(3.5F).sound(SoundType.COPPER));
+        SYNTHESIZER = block("crystal_synthesizer", SynthesisTableBlock::new, BlockBehaviour.Properties.of().strength(3.5F).sound(BlockSoundSets.COPPER));
         for (CrystalKind kind : CrystalKind.values()) {
             CRYSTALS.put(kind, item(kind.id, Item::new));
             CLUSTERS.put(kind, block(kind.id + "_cluster", p -> new CrystalClusterBlock(kind, p),

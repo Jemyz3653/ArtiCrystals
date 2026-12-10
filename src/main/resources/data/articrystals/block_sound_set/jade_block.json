@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.jade.break",
+  "fall_sound": "articrystals:crystal.jade.fall",
+  "hit_sound": "articrystals:crystal.jade.hit",
+  "place_sound": "articrystals:crystal.jade.place",
+  "step_sound": "articrystals:crystal.jade.step"
+}

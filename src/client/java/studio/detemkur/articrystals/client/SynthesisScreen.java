@@ -36,7 +36,9 @@ public final class SynthesisScreen extends AbstractContainerScreen<SynthesisMenu
         g.fill(x, y, x+17, y+17, 0xFFFFFFFF);
         g.fill(x, y, x+16, y+16, 0xFF8B8B8B);
     }
-    @Override public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
+    @Override public void extractContents(GuiGraphicsExtractor g) {
+        int mouseX=g.mouseX(), mouseY=g.mouseY();
+        float delta=g.partialTicks();
         int x = leftPos, y = topPos;
         panel(g, x, y, 176, imageHeight);
         panel(g, x+180, y, 112, imageHeight);
@@ -65,5 +67,6 @@ public final class SynthesisScreen extends AbstractContainerScreen<SynthesisMenu
         g.text(font,Component.translatable("gui.articrystals.shapeless"),x+188,y+108,0xFF4C5F60,false);
         g.text(font,Component.translatable("gui.articrystals.one_each"),x+188,y+121,0xFF4C5F60,false);
         g.text(font,Component.literal((page+1)+" / "+CrystalKind.values().length),x+217,y+181,0xFF4C5F60,false);
+        super.extractContents(g);
     }
 }

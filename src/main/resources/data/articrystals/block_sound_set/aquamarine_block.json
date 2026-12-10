@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.aquamarine.break",
+  "fall_sound": "articrystals:crystal.aquamarine.fall",
+  "hit_sound": "articrystals:crystal.aquamarine.hit",
+  "place_sound": "articrystals:crystal.aquamarine.place",
+  "step_sound": "articrystals:crystal.aquamarine.step"
+}

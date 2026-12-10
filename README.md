@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.0.2+26.4
+
+Preserves mineral-specific sounds with the new sound-set registry and updates synthesis slots and GUI rendering.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/articrystals-1.0.2+26.4.jar?raw=true).
+
 # ArtiCrystals
 
 Fabric-мод для Minecraft Java Edition **26.3** от **Detemkur-Studios**.

@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.topaz.cluster_break",
+  "fall_sound": "articrystals:crystal.topaz.fall",
+  "hit_sound": "articrystals:crystal.topaz.hit",
+  "place_sound": "articrystals:crystal.topaz.place",
+  "step_sound": "articrystals:crystal.topaz.step"
+}

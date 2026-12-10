@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.rock_crystal.cluster_break",
+  "fall_sound": "articrystals:crystal.rock_crystal.fall",
+  "hit_sound": "articrystals:crystal.rock_crystal.hit",
+  "place_sound": "articrystals:crystal.rock_crystal.place",
+  "step_sound": "articrystals:crystal.rock_crystal.step"
+}

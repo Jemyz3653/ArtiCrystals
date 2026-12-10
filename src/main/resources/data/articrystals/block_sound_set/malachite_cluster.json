@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.malachite.cluster_break",
+  "fall_sound": "articrystals:crystal.malachite.fall",
+  "hit_sound": "articrystals:crystal.malachite.hit",
+  "place_sound": "articrystals:crystal.malachite.place",
+  "step_sound": "articrystals:crystal.malachite.step"
+}

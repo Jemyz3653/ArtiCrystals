@@ -8,11 +8,13 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 
 /** Each mineral has its own sound events. sounds.json retunes vanilla recordings. */
 public final class CrystalSounds {
-    public record Set(SoundType block, SoundType cluster, SoundEvent chime) {}
+    public record Set(ResourceKey<BlockSoundSet> block, ResourceKey<BlockSoundSet> cluster, SoundEvent chime) {}
     public static final Map<CrystalKind, Set> SETS = new EnumMap<>(CrystalKind.class);
 
     private static SoundEvent event(CrystalKind kind, String action) {
@@ -30,8 +32,8 @@ public final class CrystalSounds {
             SoundEvent fall = event(kind, "fall");
             SoundEvent chime = event(kind, "chime");
             SETS.put(kind, new Set(
-                new SoundType(1.0F, 1.0F, breaking, step, place, hit, fall),
-                new SoundType(1.0F, 1.0F, clusterBreak, step, place, hit, fall), chime));
+                ResourceKey.create(Registries.BLOCK_SOUND_SET, ArtiCrystals.id(kind.id + "_block")),
+                ResourceKey.create(Registries.BLOCK_SOUND_SET, ArtiCrystals.id(kind.id + "_cluster")), chime));
         }
     }
 

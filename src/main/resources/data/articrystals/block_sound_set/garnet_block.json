@@ -1,0 +1,7 @@
+{
+  "break_sound": "articrystals:crystal.garnet.break",
+  "fall_sound": "articrystals:crystal.garnet.fall",
+  "hit_sound": "articrystals:crystal.garnet.hit",
+  "place_sound": "articrystals:crystal.garnet.place",
+  "step_sound": "articrystals:crystal.garnet.step"
+}
